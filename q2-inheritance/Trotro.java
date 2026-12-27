@@ -1,6 +1,6 @@
 
 /*
- * Name: [Your Full Name]
+ * Name: Obeng George Junior
  * Student ID: 22464245
  * Question: 2 - Inheritance
  */
